@@ -23,7 +23,7 @@ This guide describes the one-time setup you need before the commands will work.
 
 ## Prerequisites
 
-- A **Java Development Kit (JDK)**, version 11 or later.
+- A **Java Development Kit (JDK)**, version 21 or later.
 - The **Maven** build and dependency-management tool.
 - **Git**, to get the source code.
 - The [efx-cli](https://github.com/OP-TED/efx-cli) source code.
@@ -34,7 +34,7 @@ Run these checks in a terminal. Each should print a version; if any command is n
 recognised, follow the corresponding step below.
 
 ```
-java -version      # JDK 11 or later (Step 1)
+java -version      # JDK 21 or later (Step 1)
 javac -version     # same version as java (Step 1)
 mvn -version       # Apache Maven, reporting your JDK (Step 2)
 git --version      # to get the source code (Step 4)
@@ -59,7 +59,7 @@ Maven's own configuration lives in a file called `settings.xml` in the same
 
 ## Step 1 — Install a Java Development Kit
 
-1. Install a JDK (Java Development Kit), version 11 or later.
+1. Install a JDK (Java Development Kit), version 21 or later.
 2. Set the `JAVA_HOME` environment variable to the JDK installation folder, and add
    its `bin` directory to your `PATH`.
 3. Open a new terminal and confirm both tools are found:

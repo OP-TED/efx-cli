@@ -1,3 +1,17 @@
+# EFX CLI 0.2.0 Release Notes
+
+_The EFX CLI is a command line interface for the EFX Toolkit. It provides an interactive shell and one-shot commands for translating, validating, and visualising eForms notices using EFX._
+
+---
+
+## In this release
+
+### Java 21 required
+
+EFX CLI 0.2.0 requires Java 21 or later, both to build it and to run it. Version 0.1.0 required Java 11.
+
+---
+
 # EFX CLI 0.1.0 Release Notes
 
 _The EFX CLI is a command line interface for the EFX Toolkit. It provides an interactive shell and one-shot commands for translating, validating, and visualising eForms notices using EFX._
