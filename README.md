@@ -6,6 +6,8 @@ Command Line Interface for the EFX Toolkit.
 
 EFX CLI 0.2.0 and later require Java 21 or later. (EFX CLI 0.1.0 targeted Java 11.)
 
+For step-by-step setup, including the Maven configuration needed to build it, see [INSTALLATION.md](INSTALLATION.md).
+
 ## Building
 
 ```bash
