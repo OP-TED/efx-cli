@@ -6,9 +6,15 @@ _The EFX CLI is a command line interface for the EFX Toolkit. It provides an int
 
 ## In this release
 
-### Java 21 required
+EFX CLI 0.2.0 requires Java 21 or later, both to build it and to run it. It uses EFX Toolkit 2.0.0-alpha.10 and eForms Notice Viewer 0.14.0, and therefore supports the EFX 2 language of eForms SDK 2.0.0-alpha.6.
 
-EFX CLI 0.2.0 requires Java 21 or later, both to build it and to run it. Version 0.1.0 required Java 11.
+For dynamic rules, newly translated rules pass the complete query string to the external service, and each request is made only once. The format of this call has changed: before you use, in the default mode `phpure`, a Schematron with dynamic rules that was generated with version 0.1.0, translate the rules again with `translate-rules`. With the option `--rules`, the rules are translated automatically. EFX 2 rules of your own must first follow the language changes described in the release notes of eForms SDK 2.0.0-alpha.6.
+
+The `visualise` command displays notices of SDK 2 in the new layout of the Notice Viewer. After upgrading, use `visualise --force` the first time that you display each view again, so that its cached style sheet is rebuilt.
+
+In the output of `extract-dependencies`, the key `codeLists` is renamed to `codelists`. Applications that read this output must use the new key.
+
+The new file INSTALLATION.md describes step by step how to install the EFX CLI.
 
 ---
 
