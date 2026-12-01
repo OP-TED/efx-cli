@@ -23,7 +23,7 @@ This will create an executable jar in the `target` directory.
 Run without arguments to start the interactive shell:
 
 ```bash
-java -jar target/efx-cli-0.1.0.jar
+java -jar target/efx-cli-0.2.0.jar
 ```
 
 The shell provides tab completion, command history (persisted in `~/.efx-cli/history`), syntax highlighting, and auto-suggestions from history.
@@ -33,7 +33,7 @@ The shell provides tab completion, command history (persisted in `~/.efx-cli/his
 Pass a command directly:
 
 ```bash
-java -jar target/efx-cli-0.1.0.jar validate --rules rules.efx --notice notice.xml -v 2.0.0
+java -jar target/efx-cli-0.2.0.jar validate --rules rules.efx --notice notice.xml -v 2.0.0
 ```
 
 ### Commands
@@ -58,7 +58,7 @@ validate --rules <file> --notice <file> [options]
 | `--mode` | Validation mode: `phpure` (default) or `schxslt` |
 | `--mock` | Start a built-in mock API server (`true`, `false`, or `error`) |
 
-Either `--rules` or `--schematron` is required. When using `--rules`, `--sdk-version` is also required (or set via `config`).
+Either `--rules` or `--schematron` is required. With `--rules`, the SDK version is taken from `--sdk-version`, otherwise from the notice, and otherwise from the session configuration.
 
 The SVRL report is always written to the `output/` directory by default. Use `--output` to override the path.
 
