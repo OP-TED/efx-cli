@@ -212,7 +212,7 @@ Schematron rules). `efx-cli` obtains the SDK in one of two ways:
 - **Automatically** — it downloads the SDK the first time it is needed; or
 - **From disk** — you provide the SDK yourself and point `efx-cli` at it.
 
-By default, only published SDK versions, such as `2.0.0-alpha.5`, are downloaded
+By default, only published SDK versions, such as `2.0.0-alpha.6`, are downloaded
 automatically. For a snapshot version, such as `2.0.0-SNAPSHOT`, you must provide
 the SDK from disk, or, in the interactive shell, enable snapshot downloads with
 `config snapshots true`.
@@ -222,7 +222,7 @@ named exactly after the SDK version**, with the SDK contents inside:
 
 ```
 eforms-sdk/                 <- the "SDK root" you pass to --sdk-path
-  2.0.0-alpha.5/            <- a folder named exactly the SDK version
+  2.0.0-alpha.6/            <- a folder named exactly the SDK version
     fields/
     codelists/
     view-templates/
@@ -234,7 +234,7 @@ You then refer to it with two options: `--sdk-path` (the root) and `--sdk-versio
 (the sub-folder name):
 
 ```
---sdk-path ./eforms-sdk --sdk-version 2.0.0-alpha.5
+--sdk-path ./eforms-sdk --sdk-version 2.0.0-alpha.6
 ```
 
 If you omit `--sdk-path`, `efx-cli` uses a folder named `eforms-sdk` in the current
@@ -273,7 +273,7 @@ the Windows command prompt).
 **Translate EFX rules to Schematron**
 
 ```
-java -jar efx-cli-<version>.jar translate-rules --input rules.efx --sdk-path ./eforms-sdk --sdk-version 2.0.0-alpha.5 --output output-folder
+java -jar efx-cli-<version>.jar translate-rules --input rules.efx --sdk-path ./eforms-sdk --sdk-version 2.0.0-alpha.6 --output output-folder
 ```
 
 The generated `.sch` files are written to `output-folder`.
@@ -281,7 +281,7 @@ The generated `.sch` files are written to `output-folder`.
 **Extract dependencies from EFX rules**
 
 ```
-java -jar efx-cli-<version>.jar extract-dependencies --input rules.efx --sdk-path ./eforms-sdk --sdk-version 2.0.0-alpha.5 --output dependencies.json
+java -jar efx-cli-<version>.jar extract-dependencies --input rules.efx --sdk-path ./eforms-sdk --sdk-version 2.0.0-alpha.6 --output dependencies.json
 ```
 
 The generated JSON is written to `dependencies.json`.
@@ -298,7 +298,7 @@ alternative validation engine if needed (the default is `phpure`).
 **Validate a notice against EFX rules**
 
 ```
-java -jar efx-cli-<version>.jar validate --notice notice.xml --rules rules.efx --sdk-path ./eforms-sdk --sdk-version 2.0.0-alpha.5 --output report.svrl
+java -jar efx-cli-<version>.jar validate --notice notice.xml --rules rules.efx --sdk-path ./eforms-sdk --sdk-version 2.0.0-alpha.6 --output report.svrl
 ```
 
 `--sdk-version` can be omitted if the notice declares its SDK version, and
